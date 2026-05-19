@@ -1,0 +1,279 @@
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 560px;
+}
+.hero-text {
+  background: var(--beige);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 64px 56px;
+  gap: 16px;
+}
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+}
+.hero-title {
+  font-size: clamp(40px, 5vw, 72px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+}
+.hero-sub {
+  font-size: 15px;
+  color: #555;
+  max-width: 320px;
+}
+.hero-ctas {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.hero-btn-primary {
+  padding: 14px 28px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  transition: background 0.15s;
+}
+.hero-btn-primary:hover { background: #444; }
+.hero-btn-secondary {
+  padding: 13px 28px;
+  background: none;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  transition: background 0.15s;
+}
+.hero-btn-secondary:hover { background: rgba(0,0,0,0.05); }
+.hero-image { overflow: hidden; }
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Categories */
+.categories { padding: 48px 24px; }
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.category-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  display: block;
+}
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.category-card:hover img { transform: scale(1.05); }
+.category-label {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 14px 16px;
+  text-align: center;
+}
+
+/* Sections */
+.section {
+  padding: 48px 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.section-link {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--primary);
+  text-decoration: underline;
+}
+.scroll-controls {
+  display: flex;
+  gap: 4px;
+}
+.scroll-controls button {
+  background: none;
+  border: 1px solid var(--border);
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--primary);
+}
+.scroll-controls button:hover { background: var(--light-gray); }
+
+/* Horizontal scroll */
+.horizontal-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+.horizontal-scroll::-webkit-scrollbar { display: none; }
+.scroll-item {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+}
+
+/* Trending grid */
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px 12px;
+}
+
+/* Email signup */
+.email-signup {
+  background: var(--primary);
+  padding: 64px 24px;
+  text-align: center;
+}
+.email-inner {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.email-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.6);
+}
+.email-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.01em;
+}
+.email-sub {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+.email-form {
+  display: flex;
+  width: 100%;
+  margin-top: 8px;
+}
+.email-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  font-size: 13px;
+  outline: none;
+  font-family: var(--font);
+}
+.email-form button {
+  padding: 14px 24px;
+  background: var(--red);
+  color: #fff;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+.email-form button:hover { background: #c62d38; }
+.email-disclaimer {
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+}
+
+/* Footer */
+.footer {
+  background: var(--light-gray);
+  padding: 48px 24px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  max-width: 1280px;
+  margin: 0 auto 32px;
+}
+.footer-grid h4 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 14px;
+}
+.footer-grid ul { display: flex; flex-direction: column; gap: 8px; }
+.footer-grid a {
+  font-size: 12px;
+  color: var(--muted);
+}
+.footer-grid a:hover { color: var(--primary); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  font-size: 11px;
+  color: var(--muted);
+}
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { color: var(--muted); }
+.footer-links a:hover { color: var(--primary); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .trending-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-text { padding: 40px 24px; }
+  .hero-image { height: 300px; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+  .trending-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+}
+@media (max-width: 480px) {
+  .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .trending-grid { grid-template-columns: repeat(2, 1fr); gap: 10px 8px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .email-form { flex-direction: column; }
+  .email-form input { width: 100%; }
+  .email-form button { width: 100%; }
+}
